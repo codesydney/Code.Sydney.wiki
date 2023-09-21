@@ -1,1 +1,1 @@
-![image](https://github.com/codesydney/Code.Sydney/assets/7553347/5ff75988-93c3-403b-b96b-5f2f9f5930e4)
+![image](https://github.com/codesydney/Code.Sydney/assets/7553347/4e3781eb-e410-49ea-a5ce-55217725ba97)
